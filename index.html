@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d130d">
+<title>Open Canopy | An open-source camera trap for rainforest research</title>
+<meta name="description" content="Open Canopy is developing a low-cost, open-source 360° camera trap for wildlife research in the Peruvian Amazon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top">Open Canopy</a>
+  <details id="menu">
+    <summary>Menu</summary>
+    <nav>
+      <a href="#film">The camera</a>
+      <a href="#versions">Development</a>
+      <a href="#field">Field work</a>
+      <a href="#about">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </details>
+</header>
+
+<main id="top">
+<section id="film">
+  <div class="stage">
+    <picture class="forest">
+      <source media="(orientation: landscape)" srcset="img/forest.webp">
+      <img src="img/forest-tall.webp" alt="" fetchpriority="high">
+    </picture>
+    <div class="dark"></div>
+    <canvas id="cv"></canvas>
+    <img id="poster" src="img/v3.webp" alt="Rendering of the Open Canopy camera trap: a clear tube holding three cameras, a computer and batteries between two green caps">
+    <div class="shade"></div>
+
+    <div class="ch" data-a="0" data-b="0.115">
+      <h1>A 360° camera trap for rainforest research</h1>
+      <p>Low-cost, open source, and designed to be built and repaired by the field teams who use it.</p>
+    </div>
+    <div class="ch" data-a="0.135" data-b="0.305">
+      <h2>Coverage in every direction</h2>
+      <p>A conventional camera trap records one field of view. Open Canopy places three 8-megapixel cameras 120° apart, so an animal approaching from behind is still recorded.</p>
+    </div>
+    <div class="ch" data-a="0.335" data-b="0.515">
+      <h2>Made with accessible parts</h2>
+      <p>Three 3D-printed components, a length of acrylic tube, O-rings and threaded rod. The assembled unit is 180 mm tall.</p>
+    </div>
+    <div class="ch" data-a="0.54" data-b="0.685">
+      <h2>Serviceable in the field</h2>
+      <p>Each layer separates. A camera, circuit board or printed part can be replaced at a field station without returning the unit to a manufacturer.</p>
+    </div>
+    <div class="ch" data-a="0.71" data-b="0.84">
+      <h2>Records when something moves</h2>
+      <p>Passive infrared sensors detect body heat and wake a Raspberry Pi 4, which records from the camera facing the animal. Power comes from two 18650 cells.</p>
+    </div>
+    <div class="ch" data-a="0.87" data-b="1.01">
+      <h2>Built for night surveys</h2>
+      <p>Eighteen 850 nm infrared LEDs illuminate the scene after dark. They are shown in red here; in person they are close to invisible.</p>
+    </div>
+    <p class="fine">Renderings from the project's CAD files</p>
+  </div>
+</section>
+
+<div class="paper">
+<section id="mission" class="wrap intro">
+  <p class="lead">Open Canopy is a student-led research project developing wildlife monitoring equipment with scientists working in the Peruvian Amazon.</p>
+  <div class="cols">
+    <p>Camera traps are one of the basic tools of conservation biology, but equipment budgets limit how many a field team can deploy, and a broken unit in a remote forest often stays broken.</p>
+    <p>We are designing an alternative that costs less, sees more, and can be repaired on site. It is being developed in Dallas with feedback from Peruvian biologists, in collaboration with Andrés Ruzo and the Boiling River Project. All of the designs are published for other groups to use.</p>
+  </div>
+</section>
+
+<section id="versions" class="wrap">
+  <h2>Development</h2>
+  <div class="versions">
+    <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v1-pir-bracket" target="_blank" rel="noopener">
+      <img src="img/v1.webp" alt="Rendering of the version 1 sensor bracket" loading="lazy">
+      <h3>Version 1</h3><p>A printed bracket holding three motion sensors, used to trigger a Ricoh Theta 360° camera over Wi-Fi.</p>
+    </a>
+    <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v2-asm20" target="_blank" rel="noopener">
+      <img src="img/v2.webp" alt="Rendering of the version 2 camera holder" loading="lazy">
+      <h3>Version 2</h3><p>Replaced the commercial 360° camera with three IMX219 camera modules and infrared flash, mounted around a printed core.</p>
+    </a>
+    <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360" target="_blank" rel="noopener">
+      <img src="img/v3.webp" alt="Rendering of the version 3 camera trap" loading="lazy">
+      <h3>Version 3 <span>Current</span></h3><p>Cameras, computer, batteries, sensors and night lighting in a single compact housing, with custom circuit boards.</p>
+    </a>
+  </div>
+</section>
+
+<section id="build" class="wrap two">
+  <div>
+    <h2>Open hardware and software</h2>
+    <p>Everything needed to study, build or modify the camera is public under the MIT license.</p>
+    <p class="note"><strong>Current status:</strong> the design is complete in CAD and prototyping is underway. It has not yet been field tested or verified as waterproof.</p>
+  </div>
+  <ul class="files">
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/stl" target="_blank" rel="noopener">3D print files<span>STL</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/cad" target="_blank" rel="noopener">CAD source<span>OpenSCAD</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/pcb" target="_blank" rel="noopener">Circuit boards<span>KiCad</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/code" target="_blank" rel="noopener">Code and firmware<span>Python, C</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v3-compact-360/parts_list.csv" target="_blank" rel="noopener">Parts list<span>CSV</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v3-compact-360/README.md" target="_blank" rel="noopener">Assembly guide<span>8 steps</span></a></li>
+  </ul>
+</section>
+
+<section class="wrap bench">
+  <h2>From the workbench</h2>
+  <div class="strip">
+    <figure><img src="img/proto-360-camera-closeup.jpg" alt="Camera ring prototype on the bench" loading="lazy"><figcaption>Camera ring prototype</figcaption></figure>
+    <figure><img src="img/proto-motion-sensor-hand.jpg" alt="Motion sensor head held in a hand" loading="lazy"><figcaption>Motion trigger head</figcaption></figure>
+    <figure><img src="img/proto-motion-sensor-desk.jpg" alt="Sensor head on a desk" loading="lazy"><figcaption>Compact sensor head</figcaption></figure>
+    <figure><img src="img/proto-motion-sensor-wired.jpg" alt="Sensors wired to a breadboard" loading="lazy"><figcaption>Sensor wiring test</figcaption></figure>
+  </div>
+</section>
+</div>
+
+<section id="field" class="field">
+  <img src="img/boiling-river.jpg" alt="The Boiling River in the Peruvian Amazon" loading="lazy">
+  <div class="wrap">
+    <h2>Field work at the Boiling River</h2>
+    <p class="lead">The Shanay-Timpishka is a four-mile stretch of river in the Peruvian Amazon that runs hot enough to brew tea. The protected rainforest around it is our first planned field site.</p>
+    <ol>
+      <li><time>Now, Dallas</time><h3>Prototype and test</h3><p>Outdoor testing for water resistance, battery life and recording reliability.</p></li>
+      <li><time>2027, Peru</time><h3>Side-by-side comparison</h3><p>During the Boiling River Expedition, we plan to run a unit alongside a conventional camera trap and compare the wildlife encounters each records.</p></li>
+      <li><time>After</time><h3>Publish and expand</h3><p>Improve the design from field results and release it for other teams.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="paper">
+<section id="about" class="wrap">
+  <h2>Team</h2>
+  <article class="person">
+    <img src="img/dax-lennox.jpg" alt="Dax Lennox" loading="lazy">
+    <div>
+      <h3>Dax Lennox</h3>
+      <p class="role">Founder. St. Mark's School of Texas, Dallas</p>
+      <p>I started Open Canopy as an independent engineering project after meeting Andrés Ruzo, founder of the Boiling River Project. He was speaking at my school, and I talked to him after.</p>
+      <p>I'm building a low-cost 360° wildlife camera trap that research teams with limited equipment budgets can afford, set up, and repair themselves. I've made progress on the core camera system at St. Mark's School of Texas in Dallas and in my own work room at home. I wrote Python software that runs on a Raspberry Pi, listens for signals from passive infrared (PIR) motion sensors, and triggers the 360° camera when the sensors detect movement. Peruvian biologists are giving me feedback on how to make it practical for fieldwork.</p>
+      <p>I'll do most of the development and testing in Dallas, including outdoor tests for water resistance, battery life, and recording reliability. During the 2027 Boiling River Expedition in Peru, I plan to work with Andrés and his team to run an Open Canopy unit alongside a conventional camera trap and compare which wildlife encounters each camera records.</p>
+      <p>I'll use the field results to improve the design and publish the build files, parts list, and assembly instructions so researchers and conservation groups around the world can build and adapt their own cameras. This is one of many equipment builds I have planned for Andrés.</p>
+    </div>
+  </article>
+  <article class="person">
+    <img src="img/andres-ruzo.jpg" alt="Andrés Ruzo" loading="lazy">
+    <div>
+      <h3>Andrés Ruzo</h3>
+      <p class="role">Research partner. Boiling River Project, Peru</p>
+      <p>Andrés Ruzo is a Peruvian-Nicaraguan-American geoscientist, National Geographic Explorer, and author of <i>The Boiling River: Adventure and Discovery in the Amazon</i>. He's best known for scientifically documenting the Shanay-Timpishka, a 4-mile stretch of Amazon river that runs hot enough to brew tea.</p>
+      <p>Beyond the river, his work focuses on protecting the surrounding rainforest, supporting indigenous stewardship, and building scientific infrastructure where it has never existed, through the Boiling River Project in Mayantuyacu, Peru.</p>
+      <p>Andrés came to me with a real research need: a way to monitor remote sections of his protected rainforest: wildlife, disturbance, illegal mining and logging, changes in the soundscape over time. That conversation became Open Canopy.</p>
+    </div>
+  </article>
+</section>
+</div>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Work with us</h2>
+    <p class="lead">We'd like to hear from researchers, field teams, engineers and educators, whether you want to deploy a camera, help build one, or ask a question.</p>
+    <p class="links"><a href="mailto:daxlennox1@gmail.com">daxlennox1@gmail.com</a><a href="https://github.com/WoofyDax/OpenCanopy" target="_blank" rel="noopener">GitHub</a></p>
+    <footer><span>Open Canopy, 2026</span><span>Dallas, Texas and Mayantuyacu, Peru</span></footer>
+  </div>
+</section>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
