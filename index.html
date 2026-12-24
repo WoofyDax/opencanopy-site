@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -36,32 +36,32 @@
     </picture>
     <div class="dark"></div>
     <canvas id="cv"></canvas>
-    <img id="poster" src="img/v3.webp" alt="Rendering of the Open Canopy camera trap: a clear tube holding three cameras, a computer and batteries between two green caps">
+    <img id="poster" src="img/poster6.webp" alt="Rendering of the Open Canopy camera trap: a clear tube between two green caps, hanging on four cords, with cameras, lamps and wiring visible inside">
     <div class="shade"></div>
 
     <div class="ch" data-a="0" data-b="0.115">
       <h1>A 360° camera trap for rainforest research</h1>
       <p>Low-cost, open source, and designed to be built and repaired by the field teams who use it.</p>
     </div>
-    <div class="ch" data-a="0.135" data-b="0.305">
-      <h2>Coverage in every direction</h2>
-      <p>A conventional camera trap records one field of view. Open Canopy places three 8-megapixel cameras 120° apart, so an animal approaching from behind is still recorded.</p>
+    <div class="ch" data-a="0.135" data-b="0.30">
+      <h2>Sees in every direction</h2>
+      <p>A conventional camera trap looks one way. Open Canopy hangs from a branch with six 5-megapixel cameras: four around, one up, one down. Nothing is left out, on the ground or in the trees.</p>
     </div>
-    <div class="ch" data-a="0.335" data-b="0.515">
+    <div class="ch" data-a="0.335" data-b="0.61">
       <h2>Made with accessible parts</h2>
-      <p>Three 3D-printed components, a length of acrylic tube, O-rings and threaded rod. The assembled unit is 180 mm tall.</p>
+      <p>Six ready-made camera boards, a length of acrylic tube, 3D-printed parts and two pieces of stripboard. No custom circuit board. The parts cost about $270 for the first unit and less for each one after.</p>
     </div>
-    <div class="ch" data-a="0.54" data-b="0.685">
+    <div class="ch" data-a="0.635" data-b="0.765">
       <h2>Serviceable in the field</h2>
-      <p>Each layer separates. A camera, circuit board or printed part can be replaced at a field station without returning the unit to a manufacturer.</p>
+      <p>The power bank and memory card drop out through a door underneath, so the lenses stay sealed. A camera or board can be replaced at a field station.</p>
     </div>
-    <div class="ch" data-a="0.71" data-b="0.84">
+    <div class="ch" data-a="0.79" data-b="0.865">
       <h2>Records when something moves</h2>
-      <p>Passive infrared sensors detect body heat and wake a Raspberry Pi 4, which records from the camera facing the animal. Power comes from two 18650 cells.</p>
+      <p>Ten motion sensors detect body heat from any side. The camera corrects for its own swaying in the wind and judges how far away the animal is.</p>
     </div>
-    <div class="ch" data-a="0.87" data-b="1.01">
+    <div class="ch" data-a="0.885" data-b="1.01">
       <h2>Built for night surveys</h2>
-      <p>Eighteen 850 nm infrared LEDs illuminate the scene after dark. They are shown in red here; in person they are close to invisible.</p>
+      <p>Each camera has its own 850 nm infrared lamp. They are shown in red here; in person they are close to invisible.</p>
     </div>
     <p class="fine">Renderings from the project's CAD files</p>
   </div>
@@ -89,7 +89,19 @@
     </a>
     <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360" target="_blank" rel="noopener">
       <img src="img/v3.webp" alt="Rendering of the version 3 camera trap" loading="lazy">
-      <h3>Version 3 <span>Current</span></h3><p>Cameras, computer, batteries, sensors and night lighting in a single compact housing, with custom circuit boards.</p>
+      <h3>Version 3</h3><p>Three cameras, a Raspberry Pi, batteries, sensors and night lighting in a single compact housing, with custom circuit boards.</p>
+    </a>
+    <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v4-esp32-360" target="_blank" rel="noopener">
+      <img src="img/v4.webp" alt="Rendering of the version 4 camera trap" loading="lazy">
+      <h3>Version 4</h3><p>Six night cameras around one small ESP32 controller instead of a computer. Fast, but expensive, and blind above and below.</p>
+    </a>
+    <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v5-lowcost-360" target="_blank" rel="noopener">
+      <img src="img/v5.webp" alt="Rendering of the version 5 camera trap" loading="lazy">
+      <h3>Version 5</h3><p>Five low-cost camera boards that work as one, at less than half the price. A fifth camera looks straight up.</p>
+    </a>
+    <a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360" target="_blank" rel="noopener">
+      <img src="img/v6.webp" alt="Rendering of the version 6 camera trap" loading="lazy">
+      <h3>Version 6 <span>Current</span></h3><p>A clear tube that hangs in a tree and sees every direction, with six cameras and no custom circuit board. Its software corrects for wind.</p>
     </a>
   </div>
 </section>
@@ -98,15 +110,16 @@
   <div>
     <h2>Open hardware and software</h2>
     <p>Everything needed to study, build or modify the camera is public under the MIT license.</p>
-    <p class="note"><strong>Current status:</strong> the design is complete in CAD and prototyping is underway. It has not yet been field tested or verified as waterproof.</p>
+    <p class="note"><strong>Current status:</strong> version 6 is complete in CAD, and its software has been tested on simulated cameras. It has not been built yet, so it is neither field tested nor verified as waterproof. Testing starts with a single camera in a dark room.</p>
   </div>
   <ul class="files">
-    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/stl" target="_blank" rel="noopener">3D print files<span>STL</span></a></li>
-    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/cad" target="_blank" rel="noopener">CAD source<span>OpenSCAD</span></a></li>
-    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/pcb" target="_blank" rel="noopener">Circuit boards<span>KiCad</span></a></li>
-    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v3-compact-360/code" target="_blank" rel="noopener">Code and firmware<span>Python, C</span></a></li>
-    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v3-compact-360/parts_list.csv" target="_blank" rel="noopener">Parts list<span>CSV</span></a></li>
-    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v3-compact-360/README.md" target="_blank" rel="noopener">Assembly guide<span>8 steps</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v6-hanging-360/booklet/OpenCanopy_v6_Booklet.pdf" target="_blank" rel="noopener">Design booklet<span>PDF</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/stl" target="_blank" rel="noopener">3D print files<span>STL</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/cad" target="_blank" rel="noopener">CAD source<span>CadQuery, STEP</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/wiring" target="_blank" rel="noopener">Wiring<span>Stripboard</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/code" target="_blank" rel="noopener">Firmware and simulator<span>C++, Python</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v6-hanging-360/parts_list.csv" target="_blank" rel="noopener">Parts list<span>CSV</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v6-hanging-360/README.md" target="_blank" rel="noopener">Assembly guide<span>9 steps</span></a></li>
   </ul>
 </section>
 
@@ -171,6 +184,6 @@
 </section>
 </main>
 
-<script src="main.js"></script>
+<script src="main.js?v=6"></script>
 </body>
 </html>

@@ -17,7 +17,7 @@ function pump() {
   const i = order[next++], im = new Image();
   im.onload = () => { frames[i] = im; dirty = true; pump(); };
   im.onerror = pump;
-  im.src = `f/${small ? 's' : 'l'}/${String(i).padStart(3, '0')}.webp`;
+  im.src = `f/${small ? 's' : 'l'}/${String(i).padStart(3, '0')}.webp?v=6`;
 }
 for (let k = 0; k < 6; k++) pump();
 
