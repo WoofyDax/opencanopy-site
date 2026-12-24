@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -30,13 +30,11 @@
 <main id="top">
 <section id="film">
   <div class="stage">
-    <picture class="forest">
-      <source media="(orientation: landscape)" srcset="img/forest.webp">
-      <img src="img/forest-tall.webp" alt="" fetchpriority="high">
+    <picture id="poster">
+      <source media="(min-aspect-ratio: 1/1)" srcset="f/l/000.webp?v=7">
+      <img src="f/s/000.webp?v=7" alt="Rendering of the Open Canopy camera trap hanging in a forest: a clear tube between two green caps on four cords, with cameras, lamps and wiring visible inside" fetchpriority="high">
     </picture>
-    <div class="dark"></div>
     <canvas id="cv"></canvas>
-    <img id="poster" src="img/poster6.webp" alt="Rendering of the Open Canopy camera trap: a clear tube between two green caps, hanging on four cords, with cameras, lamps and wiring visible inside">
     <div class="shade"></div>
 
     <div class="ch" data-a="0" data-b="0.115">
@@ -63,7 +61,7 @@
       <h2>Built for night surveys</h2>
       <p>Each camera has its own 850 nm infrared lamp. They are shown in red here; in person they are close to invisible.</p>
     </div>
-    <p class="fine">Renderings from the project's CAD files</p>
+    <p class="fine">Rendered from the CAD files. Forest: photo.</p>
   </div>
 </section>
 
@@ -114,6 +112,8 @@
   </div>
   <ul class="files">
     <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v6-hanging-360/booklet/OpenCanopy_v6_Booklet.pdf" target="_blank" rel="noopener">Design booklet<span>PDF</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v6-hanging-360/docs/01_REQUIREMENTS.md" target="_blank" rel="noopener">Requirements<span>What it must do</span></a></li>
+    <li><a href="https://github.com/WoofyDax/OpenCanopy/blob/main/v6-hanging-360/docs/02_TEST_CASES.md" target="_blank" rel="noopener">Test cases<span>How each is checked</span></a></li>
     <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/stl" target="_blank" rel="noopener">3D print files<span>STL</span></a></li>
     <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/cad" target="_blank" rel="noopener">CAD source<span>CadQuery, STEP</span></a></li>
     <li><a href="https://github.com/WoofyDax/OpenCanopy/tree/main/v6-hanging-360/wiring" target="_blank" rel="noopener">Wiring<span>Stripboard</span></a></li>
@@ -184,6 +184,6 @@
 </section>
 </main>
 
-<script src="main.js?v=6"></script>
+<script src="main.js?v=7"></script>
 </body>
 </html>
