@@ -22,7 +22,7 @@ function load() {
     const i = order[next++], im = new Image();
     im.onload = () => { const done = () => { if (me === run) { frames[i] = im; dirty = true; pump(); } }; im.decode ? im.decode().then(done, done) : done(); };
     im.onerror = pump;
-    im.src = `f/${set}/${String(i).padStart(3, '0')}.webp?v=9`;
+    im.src = `f/${set}/${String(i).padStart(3, '0')}.webp?v=10`;
   };
   for (let k = 0; k < 6; k++) pump();
 }
